@@ -7,9 +7,9 @@ where Ican, activated by Ca2+, is given by:
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/Ican.png]]
 I_{CaN} is a function of [Ca]_{i}, the concentration of free Ca in the cytosol, which changes in time according to the differential equation:
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/Cai.png]]
-which in turn depends on J_{ER_{IN}} and J_{ER_{OUT}}, the flux of Ca into and out of the ER. $J_{ER_{IN}}$ and $J_{ER_{OUT}}$ are given by the following equations:
+which in turn depends on J_{ER,IN} and J_{ER,OUT}, the flux of Ca into and out of the ER. J_{ER,IN} and J_{ER,OUT} are given by the following equations:
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/JerInOut.png]]
-J_{ER_{IN}} is dependent on two non-constant terms, [Ca]_{i} itself, and l, the IP_{3} channel gating variable given by:
+J_{ER,IN} is dependent on two non-constant terms, [Ca]_{i} itself, and l, the IP_{3} channel gating variable given by:
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/ip3gating.png]]
 
 
