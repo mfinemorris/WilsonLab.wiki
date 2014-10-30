@@ -1,1 +1,0 @@
-The code in the Somatic Burster and Dendritic Burster notebooks was modified from a python script supplied by Dr. Natalia Toporikova.
