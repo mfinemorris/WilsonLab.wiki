@@ -1,4 +1,13 @@
 The following is meant only to provide a guide of the various equations of the model and to familiarize the reader with the parameters that can be set in the python notebook. For more information on the model, please consult the salient paper: <a href = http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065506/>Toporikova N, Butera RJ. Two types of independent bursting mechanisms in inspiratory neurons: an integrative model. J. Comput. Neurosci. 2011; 30:515–528.</a>
 
+The membrane potential of the dendrite is modeled by the equation:
+[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/dVdend.png]]
+where Ican, activated by Ca2+, is given by:
+[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/Ican.png]]
+I_{CaN} is a function of [Ca]_{i}, the concentration of free Ca in the cytosol, which changes in time according to the differential equation:
+[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/JerInOut.png]]
+Jerin is dependent on two non-constant terms, [Ca]_{i} itself, and l, the IP_{3} channel gating variable given by:
+
+
 The code in the Somatic Burster and Dendritic Burster notebooks was modified from a python script supplied by Dr. Natalia Toporikova.
-![](https://github.com/mfinemorris/WilsonLab/blob/roughVersion/toporikova_soma_curr.png)
+
