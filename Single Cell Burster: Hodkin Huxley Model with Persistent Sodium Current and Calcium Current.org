@@ -1,6 +1,8 @@
-The following is meant only to provide a guide of the various equations of the model and to familiarize the reader with the parameters that can be set in the python notebook. For more information on the model, please consult the salient paper: [[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065506/][Toporikova N, Butera RJ. Two types of independent bursting mechanisms in inspiratory neurons: an integrative model. J. Comput. Neurosci. 2011; 30:515–528.]]
+The following is meant only to provide a guide of the various equations of the models and to familiarize the reader with the parameters that can be set in the python notebooks. For more information on the model, please consult the salient papers (links provided below).
 
 ** Model with Persistent Sodium Current
+[[http://www.ncbi.nlm.nih.gov/pubmed/10400966][Butera RJ, Rinzel J, Smith JC. Models of respiratory rhythm generation in the pre-Bötzinger complex. I. Bursting pacemaker neurons. J. Neurophysiol. 1999a;82:382–397.]]
+
 The membrane potential of the model with a persistent sodium current is given by:
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/Vsoma1.png]],
 where I_{Na}, I_{K}, and I_{NaP} are given by:
@@ -12,6 +14,9 @@ The gating variables used in current definitions, m, n, h, and p are determined 
 
 
 ** Model with Persistent Sodium Current and Calcium Current
+
+[[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065506/][Toporikova N, Butera RJ. Two types of independent bursting mechanisms in inspiratory neurons: an integrative model. J. Comput. Neurosci. 2011; 30:515–528.]]
+
 The membrane potential of the soma in the  is modeled by the equation:
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/Vsoma2.png]].
  I_{Na}, I_{K}, and I_{NaP} are the same as in the version with the persistent sodium current above and the gating variables are described by the same generalized set of equations.
