@@ -1,9 +1,24 @@
 The following is meant only to provide a guide of the various equations of the model and to familiarize the reader with the parameters that can be set in the python notebook. For more information on the model, please consult the salient paper: [[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3065506/][Toporikova N, Butera RJ. Two types of independent bursting mechanisms in inspiratory neurons: an integrative model. J. Comput. Neurosci. 2011; 30:515–528.]]
 
+** Model with Persistent Sodium Current
+The membrane potential of the model with a persistent sodium current is given by:
+[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/Vsoma1.png]],
+where I_{Na}, I_{K}, and I_{NaP} are given by:
+[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/somaCurrents.png]].
+I_{Na} and I_{K} are the currents typically found in the Hodgkin-Huxley formulation, while I_{NaP} is a persistent sodium current added in (ref to Butera Paper).
+I_{tonic-e} is the tonic drive and I_{app} is the applied current.
+The gating variables used in current definitions, m, n, h, and p are determined by the following general equations, where x is a standing for the specific gating variable:
+[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/somaCurrents.png]].
+
+
+** Model with Persistent Sodium Current and Calcium Current
+The membrane potential of the soma in the  is modeled by the equation:
+[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/Vsoma2.png]].
+ I_{Na}, I_{K}, and I_{NaP} are the same as in the version with the persistent sodium current above and the gating variables are described by the same generalized set of equations.
 
 The membrane potential of the dendrite is modeled by the equation:
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/Vdend.png]]
-where Ican, activated by Ca2+, is given by:
+where I_{CaN}, activated by Ca^{2+}, is given by:
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/Ican.png]]
 I_{CaN} is a function of [Ca]_{i}, the concentration of free Ca in the cytosol, which changes in time according to the differential equation:
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/Cai.png]]
