@@ -13,4 +13,5 @@ J_{ER,IN} is dependent on two non-constant terms, [Ca]_{i} itself, and l, the IP
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/ip3gating.png]]
 
 
+
 The code in the Somatic Burster and Dendritic Burster notebooks was modified from a python script supplied by Dr. Natalia Toporikova.
