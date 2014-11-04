@@ -1,5 +1,7 @@
 The following is meant only to provide a guide of the various equations of the models and to familiarize the reader with the parameters that can be set in the python notebooks. For more information on the model, please consult the salient papers (links provided below).
-
+\begin{equation}
+&J_{ER_{OUT}}=V_{SERCA}\frac{\left[Ca\right]_{i}^{2}}{K_{SERCA}^{2}+\left[Ca\right]_{i}^{2}} \\
+\end{equation}
 ** Model with Persistent Sodium Current
 [[http://www.ncbi.nlm.nih.gov/pubmed/10400966][Butera RJ, Rinzel J, Smith JC. Models of respiratory rhythm generation in the pre-Bötzinger complex. I. Bursting pacemaker neurons. J. Neurophysiol. 1999a;82:382–397.]]
 
