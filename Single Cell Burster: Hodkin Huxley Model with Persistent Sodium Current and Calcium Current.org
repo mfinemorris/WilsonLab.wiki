@@ -7,7 +7,7 @@ The membrane potential of the model with a persistent sodium current is given by
 
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/model_eqs/Vsoma1.png]]
 
-where I_{Na}, I_{K}, and I_{NaP} are given by:
+where the current terms are given by:
 
 [[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/model_eqs/somaCurrents.png]]
 
