@@ -5,7 +5,7 @@ The following is meant only to provide a guide of the various equations of the m
 
 The membrane potential of the model with a persistent sodium current is given by:
 
-[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/model_eqs/Vsoma1.png]],
+[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/model_eqs/Vsoma1.png]]
 
 where I_{Na}, I_{K}, and I_{NaP} are given by:
 
@@ -15,7 +15,7 @@ I_{Na} and I_{K} are the currents typically found in the Hodgkin-Huxley formulat
 I_{tonic-e} is the tonic drive and I_{app} is the applied current.
 The gating variables used in current definitions, m, n, h, and p are determined by the following general equations, where x is a standing for the specific gating variable:
 
-[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/model_eqs/genGatingVars.png]].
+[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/model_eqs/genGatingVars.png]]
 
 
 ** Model with Persistent Sodium Current and Calcium Current
@@ -24,7 +24,7 @@ The gating variables used in current definitions, m, n, h, and p are determined 
 
 The membrane potential of the soma in the  is modeled by the equation:
 
-[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/model_eqs/Vsoma2.png]].
+[[https://github.com/mfinemorris/WilsonLab/blob/roughVersion/model_eqs/Vsoma2.png]]
 
  I_{Na}, I_{K}, and I_{NaP} are the same as in the version with the persistent sodium current above and the gating variables are described by the same generalized set of equations.
 
